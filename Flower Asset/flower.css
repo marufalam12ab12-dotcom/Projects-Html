@@ -1,0 +1,208 @@
+/*fonts-lato*/
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+/*Sheared style*/
+.btn-primary{
+    background-color: #E55473;
+    font-size: 1.25rem;
+    font-weight: 700;
+    padding: 20px 43px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+}
+
+/*header style*/
+header{
+    background-color: rgba(229, 84, 115, 0.1);
+    max-width: 1990;
+}
+.flowers-title{
+    font-size: 5rem;
+    font-weight: 800;
+    margin-bottom: 10px; 
+}
+.flowers-description{
+    font-size: 1.125rem;
+}
+.flowers{
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    gap: 97px;
+    
+}
+.about-flower{
+    max-width: 702px;
+    margin-top: 197px;
+    margin-bottom: 147px;
+
+}
+.image{
+    width: 100%;
+}
+
+
+/*main style*/
+.featured{
+    text-align: center;
+    margin-top: 150px;
+
+}
+.featured-title{
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+.featured-description{
+    font-size: 1.125rem;
+    color: rgba(39, 39, 39, 0.6);
+}
+.flowers-category{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    max-width: 1440px;
+    gap: 24px;
+    margin: 0px auto;
+}
+.flowers-category div{
+    max-width: 464px;
+    border-radius: 250px 250px 0px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#flower-1{
+    background-color: rgba(167, 33, 98, 0.15);
+}
+#flower-2{
+    background-color: rgba(5, 151, 160, 0.15);
+}
+#flower-3{
+    background-color: rgba(71, 125, 17, 0.15);
+}
+.flower-name{
+    text-decoration: underline;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 10px;  
+    width: 464px;
+}
+.flower-tree-name{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    max-width: 1440px;
+    gap: 24px;
+    margin: 0px auto;
+}
+
+
+.service{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-top: 100px;
+    background-color: rgba(39, 39, 39, 0.05);
+    max-width: 1440px;
+    height: 332px;
+    margin: 0px auto;
+    border-radius: 10px;
+}
+.Delivery{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.discount{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(229, 84, 115, 0.05);
+    margin-top: 100px;
+    gap: 150px;
+    margin-bottom: 100px;
+}
+.about-discount{
+    max-width: 594px;
+}
+.discount-intro{
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+.discpunt-description{
+    color: (39, 39, 39, 0.6);
+}
+
+.deal{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-image: url(Rectangle\ 9.png);
+    max-width: 1440px;
+    height: 449px;
+    margin: 0px auto;
+    
+
+}
+
+.input{
+    width: 700px;
+    border-radius: 10px;
+    height: 60px;
+}
+.deal-title{
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 0px;
+}
+
+
+/*media query for small device*/
+@media screen and (max-width:576px) {
+    .flowers{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .about-flower{
+        margin-top: 0px;
+    }
+        .flowers-category{
+        grid-template-columns: repeat(1,1fr);
+        width: 100%;
+    }
+    .flower-tree-name{
+        display: none;
+    }
+}
+
+
+/*media query for medium device*/
+@media screen and (min-width:576px) and (max-width:992px) {
+    .flowers{
+        flex-direction: column;
+        gap: 0px;
+    }
+    .about-flower{
+        margin-top: 0px;
+        margin-bottom: 10px;
+    }
+
+    .flowers-category{
+        grid-template-columns: repeat(1,1fr);
+        justify-items: center;
+    }
+    .flower-tree-name{
+        display: none;
+    }
+}
+
+
+
